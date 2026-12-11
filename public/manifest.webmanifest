@@ -1,0 +1,10 @@
+{
+  "name": "Siddhi Agrawal",
+  "short_name": "Siddhi Agrawal",
+  "description": "Interactive portfolio of Siddhi Agrawal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3eedf",
+  "theme_color": "#f3eedf",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
